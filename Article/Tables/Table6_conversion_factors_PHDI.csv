@@ -1,0 +1,11 @@
+factor,group,n,mean_pre,mean_post,mean_change,sd_change,wilcoxon_p
+Sex,Hombre,17,3.34,3.99,0.65,0.57,0.116
+Sex,Mujer,6,3.52,4.66,1.13,0.52,0.116
+Family income,Higher (> 2.5M COP),14,3.41,4.13,0.72,0.57,0.7462
+Family income,Lower/Middle (<= 2.5M COP),9,3.35,4.22,0.87,0.64,0.7462
+Perceived road safety,Moderate / Insecure,14,3.39,4.01,0.62,0.54,0.1969
+Perceived road safety,Safe / Very safe,9,3.39,4.42,1.03,0.61,0.1969
+Cycling tenure,<= 1 year,10,3.66,4.35,0.69,0.39,0.4199
+Cycling tenure,> 1 year,13,3.18,4.03,0.85,0.71,0.4199
+Public sport program,No,19,3.42,4.28,0.85,0.6,0.1023
+Public sport program,Yes,4,3.24,3.65,0.41,0.38,0.1023

@@ -1,0 +1,9 @@
+dimension,time,n_complete,n_items,cronbach_alpha,std_alpha
+Psychological Well-being,Pre,24,4,0.832,0.833
+Psychological Well-being,Post,24,4,0.829,0.83
+Social Capital,Pre,23,4,0.831,0.829
+Social Capital,Post,24,4,0.93,0.934
+Personal Development,Pre,23,3,0.849,0.851
+Personal Development,Post,24,3,0.918,0.919
+Global PHDI,Pre,23,11,0.895,0.895
+Global PHDI,Post,24,11,0.926,0.925

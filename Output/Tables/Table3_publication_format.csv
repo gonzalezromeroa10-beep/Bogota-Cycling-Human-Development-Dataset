@@ -1,0 +1,4 @@
+dimension,result,cohens_d,t_p_value
+Psychological Well-being,3.34 → 4.15 (Δ=0.81),0.8652617214953958,3.104363104293473e-4
+Social Capital,3.21 → 4.05 (Δ=0.84),0.7916457397464193,9.89215758335833e-4
+Personal Development,3.35 → 4.16 (Δ=0.81),0.6976617234246442,0.00363725450798083

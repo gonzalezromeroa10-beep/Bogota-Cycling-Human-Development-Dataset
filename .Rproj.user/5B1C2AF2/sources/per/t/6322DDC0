@@ -1,0 +1,27 @@
+{
+    "id": "6322DDC0",
+    "path": "~/Bogota Cycling & Human Development Dataset/Bogota Cycling & Human Development Dataset/Scripts/04_variable_classification.R",
+    "project_path": "Scripts/04_variable_classification.R",
+    "type": "r_source",
+    "hash": "4127259676",
+    "contents": "",
+    "dirty": false,
+    "created": 1790612606645.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "21,1",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1790474464,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1790474464,
+    "read_only": false,
+    "read_only_alternatives": []
+}

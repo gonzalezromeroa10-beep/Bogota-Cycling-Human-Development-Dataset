@@ -1,0 +1,4 @@
+Analysis,Statistic,P_value,Effect_size
+Paired t-test,6.31,0,NA
+Wilcoxon signed-rank,263,1e-5,NA
+Paired Cohen's d,NA,NA,1.32

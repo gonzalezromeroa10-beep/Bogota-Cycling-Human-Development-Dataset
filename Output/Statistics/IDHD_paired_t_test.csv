@@ -1,0 +1,2 @@
+test,mean_difference,statistic,df,p_value,confidence_low,confidence_high
+Paired t-test,0.8004298941798942,4.867422780956299,23,6.481987345168085e-5,0.4602467075702374,1.140613080789551

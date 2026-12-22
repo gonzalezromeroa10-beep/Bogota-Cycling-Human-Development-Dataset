@@ -1,0 +1,26 @@
+{
+    "id": "D07E2F59",
+    "path": "~/Bogota Cycling & Human Development Dataset/Bogota Cycling & Human Development Dataset/Scripts/01_Import_clean.R",
+    "project_path": "Scripts/01_Import_clean.R",
+    "type": "r_source",
+    "hash": "1861768135",
+    "contents": "",
+    "dirty": false,
+    "created": 1790612605742.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "24,1",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1790473829,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1790473829,
+    "read_only": false,
+    "read_only_alternatives": []
+}

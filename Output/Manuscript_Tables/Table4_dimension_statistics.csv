@@ -1,0 +1,4 @@
+dimension,n,pre_mean,post_mean,mean_change,t_value,df,p_value,cohens_d
+Psychological Well-being,24,3.35,4.15,0.79,4.550355553234041,23,1.4e-4,0.93
+Social Capital,23,3.38,4.11,0.73,4.970095665624831,22,6e-5,1.04
+Personal Development,23,3.46,4.17,0.71,3.9851649133568654,22,6.3e-4,0.83
